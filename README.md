@@ -33,6 +33,12 @@ La palette DSFR, la typographie Marianne (lorsque les fontes autorisées sont in
 
 *Illustrations simplifiées réalisées à partir de la palette et des pictogrammes du skin 1.0.0. Elles ne constituent pas des captures d’une instance ILIAS en production.*
 
+### Exemple DEMO
+
+![Visuel cours DEMO](images/portail_demo.png)
+
+*Exemple objet cours DEMO*
+
 ## Principales fonctionnalités
 
 | Domaine | Adaptation proposée |
