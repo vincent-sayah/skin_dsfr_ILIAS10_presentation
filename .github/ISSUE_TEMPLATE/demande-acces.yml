@@ -1,0 +1,48 @@
+name: Demande d’accès au skin DSFR
+description: Soumettre une demande d’accès à la version stable du skin pour ILIAS 10.
+title: "[Accès] Demande d’accès au skin DSFR"
+assignees:
+  - vincent-sayah
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ce formulaire crée une demande publique sur GitHub.**
+        Ne renseigner aucune donnée personnelle, information confidentielle, adresse interne, identifiant technique ou secret.
+        L'identité GitHub du demandeur est associée à la demande ; il n'est pas nécessaire de communiquer une adresse électronique.
+        Une demande n'accorde aucun droit automatiquement.
+  - type: dropdown
+    id: usage
+    attributes:
+      label: Usage envisagé
+      options:
+        - Évaluation ou démonstration
+        - Intégration sur une plateforme ILIAS
+        - Étude technique ou contribution
+        - Autre
+    validations:
+      required: true
+  - type: input
+    id: version-ilias
+    attributes:
+      label: Version d’ILIAS envisagée (si connue)
+      placeholder: "Ex. : 10.12"
+    validations:
+      required: false
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motif de la demande
+      description: Décrire brièvement l’usage envisagé, sans citer d’environnement, de client ou de données confidentielles.
+      placeholder: "Ex. : évaluer la compatibilité du skin avec une plateforme ILIAS 10."
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: Je comprends que la demande est publique et qu’une autorisation préalable est nécessaire avant toute mise à disposition.
+          required: true
+        - label: Je comprends que l’utilisation des ressources DSFR est soumise aux conditions et licences applicables.
+          required: true
