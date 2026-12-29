@@ -15,7 +15,6 @@ Ce dépôt public présente le projet. **Le code source, les archives d’instal
 3. Attendre la décision du responsable du projet.
 4. En cas d’accord, suivre les instructions de mise à disposition transmises par le responsable.
 
-Les demandes sont publiques. Il convient de ne communiquer aucune donnée personnelle, information confidentielle, adresse interne, identifiant technique ou secret. Une demande, même complète, ne vaut pas autorisation ; aucun accès ni téléchargement n’est accordé automatiquement.
 
 ## Identité visuelle
 
