@@ -60,11 +60,17 @@ Les couleurs de référence du thème sombre sont adaptées aux surfaces, action
 
 *Illustrations simplifiées réalisées à partir de la palette et des pictogrammes du skin 1.0.0. Elles ne constituent pas des captures d’une instance ILIAS en production.*
 
-### Exemple DEMO
+### Exemple DEMO thème clair
 
 ![Visuel cours DEMO](images/portail_demo.png)
 
 *Exemple d’un objet cours en thème clair.*
+
+### Exemple DEMO thème sombre
+
+![Visuel cours DEMO](images/theme_sombre.png)
+
+*Exemple d’un objet cours en thème sombre.*
 
 ## Principales fonctionnalités
 
