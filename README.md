@@ -1,8 +1,8 @@
 # Skin DSFR pour ILIAS 10
 
-**Version stable 1.1.0 (révision 3) — DSFR 1.15.4 · Thèmes clair, sombre et système**
+**Version stable 1.1.2 — DSFR 1.15.4 · Thèmes clair, sombre et système**
 
-Validée le 30 décembre 2026. La version stable 1.0.0 (thème clair uniquement) reste conservée.
+Validée le 31 décembre 2026. Les versions stables 1.0.0 (thème clair uniquement) et 1.1.0 (révision 3) restent conservées.
 
 Ce skin adapte l’interface de la plateforme de formation ILIAS 10 aux principes graphiques du Système de Design de l’État (DSFR). Il s’appuie sur Delos, le thème natif d’ILIAS, et conserve les structures, les fonctionnalités et les règles métier de la plateforme.
 
@@ -29,6 +29,16 @@ Le composant officiel DSFR « Paramètres d’affichage », accessible dans le p
 | Système | Suit le mode d’affichage du système d’exploitation, y compris ses changements |
 
 Le choix s’applique sans rechargement et est conservé localement dans le navigateur. Les corrections des révisions 2 et 3 améliorent la lisibilité en mode sombre des menus, tableaux, formulaires, filtres, groupes de tuiles, questionnaires et calendriers. Les contenus pédagogiques personnalisés et les images importées ne sont pas inversés automatiquement.
+
+## Correctifs de la version 1.1.2
+
+Cette version consolide les correctifs 1.1.1 et 1.1.2 du thème sombre :
+
+- Visibilité de la commande de repli du volet latéral.
+- Contrastes des catégories, des objets et des états de sélection de la fenêtre « Ajouter un nouvel objet ».
+- Lisibilité des commandes, repères et zones de saisie de l’éditeur de page.
+- Adaptation des tableaux pédagogiques standard, en édition et après enregistrement.
+- Conservation du thème clair et des styles de contenus personnalisés.
 
 ## Identité visuelle
 
@@ -91,17 +101,18 @@ Les couleurs de référence du thème sombre sont adaptées aux surfaces, action
 
 - Plateforme cible : **ILIAS 10**, contrôles statiques réalisés sur les versions 10.2 et 10.12.
 - Référentiel graphique : **DSFR 1.15.4**, palettes claire et sombre.
-- Version du skin : **1.1.0 (révision 3)**, version stable validée le 30 décembre 2026.
+- Version du skin : **1.1.2**, version stable validée le 31 décembre 2026.
 - Installation et mise à jour documentées ; sauvegarde préalable du skin existant et retour arrière prévus.
 - Aucun accès externe requis par le skin en fonctionnement.
 
-Le skin constitue une adaptation graphique des composants ILIAS. Il ne s’agit pas d’une certification DSFR ni d’une déclaration de conformité RGAA. Une recette fonctionnelle et d’accessibilité demeure nécessaire pour chaque environnement, notamment en présence de plugins ou de contenus pédagogiques personnalisés. Les scénarios automatisés de rendu navigateur sont documentés mais leur exécution complète n’a pas été réalisée lors de la qualification de la révision 3.
+Le skin constitue une adaptation graphique des composants ILIAS. Il ne s’agit pas d’une certification DSFR ni d’une déclaration de conformité RGAA. Une recette fonctionnelle et d’accessibilité demeure nécessaire pour chaque environnement, notamment en présence de plugins ou de contenus pédagogiques personnalisés. Les scénarios automatisés de rendu navigateur sont documentés mais leur exécution complète n’a pas été réalisée lors de la qualification de la version 1.1.2. Le statut stable repose sur la validation du mainteneur et les contrôles techniques documentés.
 
 ## Versions
 
 | Version | Statut | Modes disponibles |
 | --- | --- | --- |
-| 1.1.0 (révision 3) | Stable, version courante | Clair, sombre, système |
+| 1.1.2 | Stable, version courante | Clair, sombre, système |
+| 1.1.0 (révision 3) | Stable, conservée | Clair, sombre, système |
 | 1.0.0 | Stable, conservée | Clair |
 
 Consulter l’[historique public des versions](CHANGELOG.md). Les packages d’installation et les instructions techniques détaillées sont réservés aux bénéficiaires autorisés.
