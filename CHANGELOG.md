@@ -1,5 +1,16 @@
 # Historique public des versions
 
+## 1.1.2 — Version stable — 31 décembre 2026
+
+- Consolidation des correctifs du thème sombre introduits depuis la version 1.1.0 (révision 3).
+- Commande de repli du volet latéral et éléments de la fenêtre « Ajouter un nouvel objet » : amélioration du contraste et de la lisibilité.
+- Éditeur de page : harmonisation des commandes, des zones de saisie et des repères.
+- Tableaux pédagogiques standard : adaptation au thème sombre en édition et en consultation.
+- Maintien du thème clair, des préférences d’affichage, des contenus personnalisés et du déploiement local.
+- Validation par le mainteneur le 31 décembre 2026 ; versions stables antérieures conservées.
+
+La distribution demeure soumise à une autorisation préalable. Cette validation ne vaut pas certification DSFR ni déclaration de conformité RGAA.
+
 ## 1.1.0 — Version stable (révision 3) — 30 décembre 2026
 
 - Deux palettes DSFR 1.15.4 : claire et sombre.
